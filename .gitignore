@@ -1,0 +1,14 @@
+# Supplied data and local caches stay outside GitHub
+data/
+cache/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Local planning notes and Moodle upload with post-push commit hash
+hw4_master_plan_full_marks_blueprint.md
+implementation_plan_review_full_marks_upgrades.md
+final_plan_audit_phase_1_confirmation_guide.md
+answers.md
+
